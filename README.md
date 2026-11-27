@@ -1,5 +1,5 @@
 🌆 README: From Bash to the Boulevard
-
+- des gens font un projet ensemble / du sport
 *"Using *sqlite3* in bash is like seeing only your database. But when day
 breaks, you open your eyes to the city."*
 
@@ -12,7 +12,7 @@ This project is a meditation on duality:
    -
 
    *Day*: You walk through the city—your app lives in the real world,
-   interacting with commerce, publications, and people. It speaks many
+   interacting with commerce, publications, and people (publish a ohoto of the boulevard). It speaks many
    languages, thanks to i18n.
 
 🛠 What It Does
